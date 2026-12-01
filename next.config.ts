@@ -4,7 +4,7 @@ import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 initOpenNextCloudflareForDev();
 
 const nextConfig: NextConfig = {
-  cacheComponents: true,
+  /* cacheComponents hata diya gaya hai taaki standard SSR bina R2 ke chale */
 };
 
 export default nextConfig;
