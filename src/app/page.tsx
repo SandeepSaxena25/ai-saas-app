@@ -27,7 +27,7 @@ export default function Home() {
             href="/about" 
             className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-lg transition"
           >
-            About Project →
+            About Project -→
           </a>
         </div>
       </div>
