@@ -4,11 +4,18 @@
     "name": "ai-saas-app",
     "compatibility_date": "2025-12-01",
     "compatibility_flags": [
-      "nodejs_compat"
+      "nodejs_compat",
+      "global_fetch_strictly_public"
     ],
     "assets": {
       "directory": ".open-next/assets",
       "binding": "ASSETS"
-    }
+    },
+    "services": [
+      {
+        "binding": "WORKER_SELF_REFERENCE",
+        "service": "ai-saas-app"
+      }
+    ]
   }
   
